@@ -4,7 +4,7 @@
 I am an undergraduate B.Sc. student in Software Engineering at the Green University of Bangladesh, passionate about building useful, reliable, and secure software. My interests include software development, network engineering and cybersecurity, and I am continuously working to strengthen my technical skills and grow as a software engineer.
 
 <p align="center">
-  <a href="https://github.io">
+  <a href="https://redoneturzo.github.io">
     <img src="https://shields.io" alt="Visit My Portfolio" />
   </a>
 </p>
@@ -32,10 +32,10 @@ I am particularly interested in opportunities that allow me to learn, contribute
 
 ### Connect with Me
 <p align="center">
-  <a href="https://linkedin.com" target="_blank">
+  <a href="https://linkedin.com/in/redoneturzo" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com" target="_blank">
+  <a href="https://leetcode.com/redoneturzo" target="_blank">
     <img src="https://shields.io" alt="LeetCode" />
   </a>
   <a href="https://facebook.com" target="_blank">
